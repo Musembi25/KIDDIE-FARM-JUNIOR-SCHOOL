@@ -1,0 +1,43 @@
+{
+  "name": "Kiddie Farm Junior School",
+  "short_name": "Kiddie Farm",
+  "description": "Growing Bright Minds at Kiddie Farm! A place where learning is fun and every child's potential is nurtured.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FF6B9D",
+  "theme_color": "#FF6B9D",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "22.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "22.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["education", "school"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Admissions",
+      "short_name": "Admissions",
+      "description": "Apply for admission",
+      "url": "./#admissions",
+      "icons": [{ "src": "22.png", "sizes": "96x96" }]
+    },
+    {
+      "name": "Contact",
+      "short_name": "Contact",
+      "description": "Contact us",
+      "url": "./#contact",
+      "icons": [{ "src": "22.png", "sizes": "96x96" }]
+    }
+  ]
+}
+

@@ -1,0 +1,20 @@
+# robots.txt for Kiddie Farm Junior School
+# https://www.kiddiefarm.ac.ke/robots.txt
+
+User-agent: *
+Allow: /
+Allow: /css/
+Allow: /js/
+Allow: /images/
+Allow: /assets/
+
+# Disallow admin or private areas (if any)
+# Disallow: /admin/
+# Disallow: /private/
+
+# Sitemap location
+Sitemap: https://www.kiddiefarm.ac.ke/sitemap.xml
+
+# Crawl-delay (optional, be respectful)
+Crawl-delay: 1
+
